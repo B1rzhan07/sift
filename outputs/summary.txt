@@ -1,0 +1,7 @@
+SIFT-like demo summary
+======================
+rotated: matches=12, inliers=6
+scaled_down: matches=24, inliers=6
+darker: matches=57, inliers=49
+noisy: matches=75, inliers=69
+occluded: matches=83, inliers=78
